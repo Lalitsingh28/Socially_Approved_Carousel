@@ -84,3 +84,11 @@ socially-approved-carousel/
             ├── VideoPlayer.jsx  # Player: controls, progress, spinner
             └── Toast.jsx        # Animated notification
 ```
+
+
+## Deployed links
+
+```
+Backend URL: https://socially-approved-carousel-tc09.onrender.com
+Frontend URL: https://socially-approved-carousel-two.vercel.app/
+```
