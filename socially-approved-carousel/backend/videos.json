@@ -1,0 +1,134 @@
+[
+  {
+    "id": "1",
+    "title": "Big Buck Bunny",
+    "author": "@blenderfoundation",
+    "description": "A large and lovable rabbit deals with bullying in this open-source animation 🐰",
+    "videoUrl": "https://samplelib.com/mp4/sample-10s-360p.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v1/400/700",
+    "likes": 42300,
+    "shares": 1823,
+    "views": 214000
+  },
+  {
+    "id": "2",
+    "title": "Elephant Dream",
+    "author": "@blenderstudio",
+    "description": "The first Blender Open Movie — a surrealist trip through a mechanical world 🐘",
+    "videoUrl": "https://dn600306.us.archive.org/0/items/ElephantsDream/ed_1024_512kb.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v2/400/700",
+    "likes": 31900,
+    "shares": 980,
+    "views": 178000
+  },
+  {
+    "id": "3",
+    "title": "For Bigger Blazes",
+    "author": "@google_ads",
+    "description": "Chrome speed is something else entirely. See what it feels like 🔥",
+    "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v3/400/700",
+    "likes": 8750,
+    "shares": 430,
+    "views": 62000
+  },
+  {
+    "id": "4",
+    "title": "For Bigger Escapes",
+    "author": "@chrometeam",
+    "description": "Escape into the unknown. Chrome takes you further ✈️",
+    "videoUrl": "https://media.w3.org/2010/05/bunny/movie.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v4/400/700",
+    "likes": 15200,
+    "shares": 760,
+    "views": 95000
+  },
+  {
+    "id": "5",
+    "title": "For Bigger Fun",
+    "author": "@chrometeam",
+    "description": "Fun is where Chrome goes. Join the ride 🎉",
+    "videoUrl": "https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v5/400/700",
+    "likes": 22100,
+    "shares": 1100,
+    "views": 143000
+  },
+  {
+    "id": "6",
+    "title": "For Bigger Joyrides",
+    "author": "@chrometeam",
+    "description": "Life's a joyride when Chrome is in the driver's seat 🚗",
+    "videoUrl": "https://media.w3.org/2010/05/video/movie_300.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v6/400/700",
+    "likes": 18400,
+    "shares": 890,
+    "views": 112000
+  },
+  {
+    "id": "7",
+    "title": "For Bigger Meltdowns",
+    "author": "@chrometeam",
+    "description": "Sometimes you just need to let it all out 😤🔥",
+    "videoUrl": "https://filesamples.com/samples/video/mp4/sample_640x360.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v7/400/700",
+    "likes": 34500,
+    "shares": 2300,
+    "views": 267000
+  },
+  {
+    "id": "8",
+    "title": "Subaru Outback",
+    "author": "@subarudrives",
+    "description": "Take the road less traveled. Outback ready for anything 🌲",
+    "videoUrl": "https://filesamples.com/samples/video/mp4/sample_1920x1080.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v8/400/700",
+    "likes": 9800,
+    "shares": 540,
+    "views": 78000
+  },
+  {
+    "id": "9",
+    "title": "Tears of Steel",
+    "author": "@blenderfoundation",
+    "description": "A sci-fi epic with robots and heartbreak. Open source, open heart 🤖",
+    "videoUrl": "https://www.w3schools.com/html/movie.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v9/400/700",
+    "likes": 56700,
+    "shares": 4100,
+    "views": 389000
+  },
+  {
+    "id": "10",
+    "title": "Volkswagen GTI",
+    "author": "@vw_official",
+    "description": "Performance. Precision. Pure driving pleasure 🏎️",
+    "videoUrl": "https://www.w3schools.com/html/mov_bbb.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v10/400/700",
+    "likes": 27300,
+    "shares": 1650,
+    "views": 198000
+  },
+  {
+    "id": "11",
+    "title": "We Are Going On Bullrun",
+    "author": "@bullrunofficial",
+    "description": "The most insane road trip on earth. Are you in? 🛣️🔥",
+    "videoUrl": "https://media.w3.org/2010/05/sintel/trailer.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v11/400/700",
+    "likes": 41200,
+    "shares": 3200,
+    "views": 301000
+  },
+  {
+    "id": "12",
+    "title": "What Car Can You Get",
+    "author": "@cardealershow",
+    "description": "Your budget, your dream, your ride. Let's find out 🚘",
+    "videoUrl": "https://media.w3.org/2010/05/bunny/movie.mp4",
+    "thumbnailUrl": "https://picsum.photos/seed/v12/400/700",
+    "likes": 13600,
+    "shares": 720,
+    "views": 89000
+  }
+]
